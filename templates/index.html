@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Postfix Calculator</title>
+</head>
+<body>
+    <h1>Postfix Calculator</h1>
+
+    <form method="POST">
+        <input type="text" name="expression"
+               placeholder="Enter Expression"
+               required>
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if result is not none %}
+        <h2>Result: {{ result }}</h2>
+    {% endif %}
+</body>
+</html>
